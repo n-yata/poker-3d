@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "spec-kit": {
+      "command": "<SPEC_KIT_ROOT>/mcp/bin/kit-mcp.exe",
+      "args": ["-root", "<SPEC_KIT_ROOT>"]
+    }
+  }
+}

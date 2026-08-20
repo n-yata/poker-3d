@@ -1,0 +1,37 @@
+*.log
+
+# OS が自動生成するファイル
+.DS_Store
+Thumbs.db
+
+# 資格情報ファイル(誤配置時の事故防止)
+*.pem
+*.key
+*.p12
+id_rsa*
+
+# 資格情報の実値
+.env
+.env.*
+# 否定パターンは後勝ちのため、必ず .env.* より後に書く
+!.env.example
+
+# Claude Code のマシンローカル設定・一時ファイル
+# session-env/ は環境変数の値を含みうるため、必ず除外する
+**/.claude/settings.local.json
+**/.claude/session-env/
+**/.claude/worktrees/
+
+# MCP サーバー定義(マシン固有の絶対パスを含むため共有しない。.mcp.json.example を参照)
+.mcp.json
+
+# 依存・ビルド成果物
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+
+# IDE のローカル設定
+.vscode/
+.idea/
