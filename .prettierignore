@@ -1,0 +1,10 @@
+# kit 複製物はバイト保持(kit-sync の改変検知を誤報させない)— development-guidelines.md
+.claude/skills/
+.claude/agents/
+.claude/hooks/
+
+# 生成物
+dist/
+coverage/
+node_modules/
+package-lock.json
